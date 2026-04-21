@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGE | Sistema de Gestão de Clientes</title>
+    <link rel="stylesheet" href="cadastro-cliente.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>👥 Gestão de Clientes</h1>
+            <p>Integração Direta com API CrudCrud</p>
+        </header>
+
+        <section class="form-container">
+            <form id="cliente-form">
+                <input type="text" id="nome" placeholder="Nome do Cliente" required>
+                <input type="email" id="email" placeholder="E-mail" required>
+                <button type="submit" id="btn-salvar">Cadastrar Cliente</button>
+            </form>
+        </section>
+
+        <section class="list-container">
+            <h2>Clientes Cadastrados</h2>
+            <ul id="lista-clientes">
+                </ul>
+        </section>
+    </main>
+
+    <script src="cadastro-cliente.js"></script>
+</body>
+</html>
